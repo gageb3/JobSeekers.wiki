@@ -11,6 +11,6 @@
 ## [Meetings](https://github.com/gageb3/JobList/wiki/Meetings)
 
 
-## Demo Script
+## [Demo Script](https://github.com/gageb3/JobList/wiki/Demo-Script)
 
 
