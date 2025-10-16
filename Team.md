@@ -4,6 +4,7 @@ My major is Computer Information Systems. My career goal is to be versatile in a
 
 ## Jonathan Hall:
 Type 1 Enneagram personality type: The Ethical. My major is CIS.
+Personality Reflection: In a team environment, I can be very honest, engaged and reliable. However, under certain circumstances I can become quite irritable or overly critical.
 
 ## Raiden Greene:
 ## Will Cisco:
