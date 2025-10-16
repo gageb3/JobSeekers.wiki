@@ -1,6 +1,6 @@
 # Welcome to the Recruiters wiki!
 
-[Team](https://github.com/gageb3/JobList/wiki/Team)
+## [Team](https://github.com/gageb3/JobList/wiki/Team)
 
 ## Dev Processes
 
