@@ -5,6 +5,7 @@
 ### Gage Bays:
 
 ### Jonathan Hall:
+Type 1 Enneagram personality type: The Ethical. My major is CIS.
 
 ### Raiden Greene:
 
