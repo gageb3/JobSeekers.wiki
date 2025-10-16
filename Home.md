@@ -10,8 +10,7 @@
 
 ## [Meetings](https://github.com/gageb3/JobList/wiki/Meetings)
 
-##[Milestones](
-
+## [Milestones](https://github.com/gageb3/JobList/wiki/Milestones)
 
 ## [Demo Script](https://github.com/gageb3/JobList/wiki/Demo-Script)
 
