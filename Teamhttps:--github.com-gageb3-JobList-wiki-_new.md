@@ -1,7 +1,7 @@
 # Team
 ## Gage Bays:
 My major is Computer Information Systems. My career goal is to be versatile in all areas of technology, to max my potential in supporting others. My enneagram is Type 2, which is a helper. <br>
-Type 2s strong team support, often boosting morale and collaboration by helping others feel valued and understood. However, they may struggle with setting boundaries or prioritizing their own needs, which can lead to burnout or overextension in a development environment.
+Type 2s bring strong team support, often boosting morale and collaboration by helping others feel valued and understood. However, they may struggle with setting boundaries or prioritizing their own needs, which can lead to burnout or overextension in a development environment.
 
 ## Jonathan Hall:
 My major is CIS. <br>
