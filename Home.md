@@ -24,3 +24,10 @@ My major is in Information Technology with on concentration in Cybersecurity.
 
 ### Issues:
 * (Add links to issues for ideas)
+
+## Guidelines & Resources
+
+## Meetings
+* Meetings will be logged in issues.
+
+
