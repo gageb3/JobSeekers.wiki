@@ -1,6 +1,6 @@
 # Welcome to the Recruiters wiki!
 
-## Team
+## Team 
 
 ### Gage Bays:
 My major is Computer Information Systems. My career goal is to be versatile in all areas of technology, to max my potential in supporting others.
@@ -19,3 +19,8 @@ My major is in Information Technology with on concentration in Cybersecurity.
 ### Team Rules
 * Will meet minimum twice a week in current class time to work together and talk about project.
 * We will communicate using text messaging and discord to work outside of class. 
+
+## Product Overview 
+
+### Issues:
+* (Add links to issues for ideas)
