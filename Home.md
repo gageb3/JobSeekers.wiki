@@ -6,7 +6,7 @@
 
 ## [Product Overview](https://github.com/gageb3/JobList/wiki/Product-Overview)
 
-## Guidelines & Resources
+## [Guidelines & Resources](https://github.com/gageb3/JobList/wiki/Guidelines-&-Resources)
 
 ## Meetings
 * Meetings will be logged in issues.
