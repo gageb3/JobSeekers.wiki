@@ -4,10 +4,7 @@
 
 ## [Dev Processes](https://github.com/gageb3/JobList/wiki/Dev-Processes)
 
-## Product Overview 
-
-### Issues:
-* (Add links to issues for ideas)
+## [Product Overview](https://github.com/gageb3/JobList/wiki/Product-Overview)
 
 ## Guidelines & Resources
 
