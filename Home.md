@@ -1,4 +1,4 @@
-# Welcome to the Recruiters wiki!
+# Welcome to the Recruiters wiki! 🥀🥀🥀
 
 ## [Team](https://github.com/gageb3/JobList/wiki/Team)
 
