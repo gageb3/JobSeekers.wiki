@@ -8,8 +8,8 @@
 
 ## [Guidelines & Resources](https://github.com/gageb3/JobList/wiki/Guidelines-&-Resources)
 
-## Meetings
-* Meetings will be logged in issues.
+## [Meetings](https://github.com/gageb3/JobList/wiki/Meetings)
+
 
 ## Demo Script
 
