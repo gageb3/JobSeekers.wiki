@@ -10,5 +10,9 @@ Type 1 Enneagram personality type: The Ethical. <br>
 Personality Reflection: In a team environment, I can be very honest, engaged and reliable. However, under certain circumstances I can become quite irritable or overly critical.
 
 ## Raiden Greene:
+I am a IT major with a concentration in cybersecurity. I hope to work with databases or networking. I am an Enneagram 9w1 with a MBTI INTP-A.<br>
+Reflection: While being a great mediator and also very adaptable, I struggle with social conflict. I might also lean towards the logical solution<br>
+rather than the emotional one. I can make good decisions that help the team rather than only one person. 
+
 ## Will Cisco:
 My major is in Information Technology with on concentration in Cybersecurity.
