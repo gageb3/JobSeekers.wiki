@@ -6,5 +6,7 @@
 - Track Progress through each stage of the hiring process
 - Receive reminders for follow-ups or important deadlines
 
+**Product Type:** A singular web-based product focused on job application organization and tracking. <br>
+
 ## Issues:
 * (Add links to issues for ideas)
