@@ -8,5 +8,8 @@
 
 **Product Type:** A singular web-based product focused on job application organization and tracking. <br>
 
+## Screenshots:
+* (Need to find examples of bad instances aka proof of why this app will help with the problem.)
+
 ## Issues:
 * (Add links to issues for ideas)
