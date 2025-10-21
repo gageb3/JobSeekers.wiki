@@ -16,6 +16,6 @@ Reflection: While being a great mediator and also very adaptable, I struggle wit
 rather than the emotional one. I can make good decisions that help the team rather than only one person. 
 
 ## Will Cisco:
-My major is in Information Technology with on concentration in Cybersecurity.
+My major is in Information Technology with on concentration in Cybersecurity. I hope to one day work with root cause analysis. I am a 7 which is "The Enthusiast". I think that this fits me very well because I am very outgoing and like to make things fun even if they aren't. I see this as a huge advantage to keep morale high. I do see myself struggling when things are boring which could possibly be a problem if not addressed. 
 
 
