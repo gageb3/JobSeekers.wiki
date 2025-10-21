@@ -6,9 +6,9 @@ My major is Computer Information Systems. My career goal is to be versatile in a
 Personality Reflection: I bring strong team support, with a goal of boosting morale and collaboration by helping others feel valued and understood. However, I may struggle with setting boundaries or prioritizing my own needs, which can lead to burnout or overextension in a development environment.
 
 ## Jonathan Hall:
-- My major is Computer Information Systems. <br>
-- Type 1 Enneagram personality type: The Ethical. <br>
-- Personality Reflection: In a team environment, I can be very honest, engaged and reliable. However, under certain circumstances I can become quite irritable or overly critical of small things.
+My major is in Computer Information Systems. I'm optimistic about the possibility of becoming a systems analyst in the future, as it interests me greatly. <br>
+Type 1 Enneagram personality type: The Ethical. <br>
+Personality Reflection: In a team environment, I can be very extremely honest, engaged and reliable. However, under certain circumstances I can become quite irritable or overly critical of small things, which I could see how that would be annoying to my peers.
 
 ## Raiden Greene:
 I am a IT major with a concentration in cybersecurity. I hope to work with databases or networking. I am an Enneagram 9w1 with a MBTI INTP-A.<br>
