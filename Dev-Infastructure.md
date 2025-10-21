@@ -1,9 +1,9 @@
-# 🧱 Development Infrastructure
+# Development Infrastructure
 
-## 💻 Current Setup
+## Current Setup
 - Node.js + Express backend
 - MongoDB Atlas database
 - Render for staging deployment
 
-## 🔒 Security Practices
+## Security Practices
 - `.env` file for secrets (excluded with `.gitignore`)
