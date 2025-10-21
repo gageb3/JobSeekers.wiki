@@ -10,7 +10,7 @@
 
 | Sprint | Goal | Status |
 |---------|------|--------|
-| Sprint 1 |  |  |
+| Sprint 1 | Project Setup & Database Connection | 🔄  |
 | Sprint 2 |  |  |
 | Sprint 3 |  |  |
 | Sprint 4 |  |  |
