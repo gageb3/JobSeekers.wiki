@@ -6,7 +6,7 @@
 
 - December 3rd / Product Reflection
 
-# 📆 Project Plan
+# Project Plan
 
 | Sprint | Goal | Status |
 |---------|------|--------|
