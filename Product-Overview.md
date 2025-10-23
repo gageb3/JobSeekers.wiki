@@ -10,6 +10,9 @@
 
 ## Screenshots:
 * (Need to find examples of bad instances aka proof of why this app will help with the problem.)
+<img width="550" height="384" alt="image" src="https://github.com/user-attachments/assets/4b8c584a-fa63-49c1-970e-031f8d0e0671" />
+<img width="550" height="384" alt="image" src="https://github.com/user-attachments/assets/8ecf8662-df54-4358-b3b3-d42499a3a586" />
+
 
 ## Issues:
 * (Add links to issues for ideas)
