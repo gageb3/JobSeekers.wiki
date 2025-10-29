@@ -16,5 +16,5 @@
 * Issues → Development / Testing → Code Review → Integration → Deployment
 * All changes are submitted through Pull Requests linked to an issue and reviewed before merging.
 
-
+![app-layout](https://github.com/user-attachments/assets/f0684124-4e37-40a1-a497-76790276af6c)
 
