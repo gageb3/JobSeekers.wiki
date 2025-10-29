@@ -16,3 +16,4 @@
 
 ## Issues:
 * (Add links to issues for ideas)
+![app-layout](https://github.com/user-attachments/assets/f0684124-4e37-40a1-a497-76790276af6c)
