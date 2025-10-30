@@ -15,6 +15,8 @@
 
 ![app-layout](https://github.com/user-attachments/assets/f0684124-4e37-40a1-a497-76790276af6c)
 
+* This is the layout that we have currently. Features like search, clear, filter, and refresh are features that we currently plan on implementing into our app.
+
 ## Issues:
 * (Add links to issues for ideas)
 
