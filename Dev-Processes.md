@@ -8,7 +8,7 @@
 
 ![app-layout](https://github.com/user-attachments/assets/f0684124-4e37-40a1-a497-76790276af6c)
 
-* This is the layout that we have currently. We plan on adding other features like the search filter to this app.
+* This is the layout that we have currently. Features like search, clear, filter, 
 
 ### Team Collaboration:
 * Each member takes ownership of specific areas such as frontend, backend, database, and documentation, while all members contribute to testing and code reviews.
