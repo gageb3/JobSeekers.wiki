@@ -17,7 +17,7 @@
 * We handle disagreements through open discussion and majority rule. All major decisions are documented in issues or meeting notes to keep the process transparent and accountable.
 
 ### Task Pipeline:
--  **🌿 Branches**
+-  *🌿 Branches*
 
 - **Main Branch**  
   Where the main code lives. It is what the site is consisted of when the user enters it.
