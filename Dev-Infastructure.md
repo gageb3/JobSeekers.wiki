@@ -7,3 +7,6 @@
 
 ## Security Practices
 - `.env` file for secrets (excluded with `.gitignore`)
+
+## Follow Up
+- Will add node mailer to the project so that we can have email functionality with users.
