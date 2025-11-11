@@ -11,7 +11,7 @@
 ## Follow Up
 - Will add node mailer to the project so that we can have email functionality with users.
 
-### Branches:
+## Branches:
 
 - **Main Branch**  
   Where the main code lives. It is what the site is consisted of when the user enters it.
