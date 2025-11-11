@@ -13,7 +13,7 @@
 | Sprint 1 | Initial Project Setup | ✅ |
 | Sprint 2 | Refactor Startup Code | ✅ |
 | Sprint 3 |    Implement Login    | ✅ |
-| Sprint 4 |  |  |
+| Sprint 4 |  Implement Filtering  | ✅ |
 
 # Epics
 - Environment Setup <br>
