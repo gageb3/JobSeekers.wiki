@@ -11,8 +11,8 @@
 | Sprint | Goal | Status |
 |---------|------|--------|
 | Sprint 1 | Initial Project Setup | ✅ |
-| Sprint 2 | Refactor Startup Code | 🔄 |
-| Sprint 3 |  |  |
+| Sprint 2 | Refactor Startup Code | ✅ |
+| Sprint 3 |    Implement Login    | ✅ |
 | Sprint 4 |  |  |
 
 # Epics
