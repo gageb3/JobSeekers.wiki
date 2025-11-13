@@ -1,4 +1,4 @@
-# Welcome to the JobSeekers wiki! 🥀🥀🥀
+# Welcome to the JobSeekers wiki! 🥀
 
 ## Team Members 👇🏼 
 ## Gage Bays: 
