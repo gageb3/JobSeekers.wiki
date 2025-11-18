@@ -14,6 +14,7 @@
 - Personality Reflection: In a team environment, I can be very extremely honest, engaged and reliable. However, under certain circumstances I can become quite irritable or overly critical of small things, which I could see how that would be annoying to my peers.
 
 ## Raiden Greene:
+- (Quality Assurance/Coder/Infrastructure Engineer) - Checks operations of repo to be up to our standards and what we need. Tests and checks code, making sure that code works and has comments. At times, will also code in new features into the project to meet project requirements. Manages remote servers and databases to connect to code and deployment.
 - I am a IT major with a concentration in cybersecurity. I hope to work with databases or networking. <br>
 - I am an Enneagram 9w1 with a MBTI INTP-A. <br>
 - Personality Reflection: While being a great mediator and also very adaptable, I struggle with social conflict. I might also lean towards the logical solution rather than the emotional one. I can make good decisions that help the team rather than only one person. 
