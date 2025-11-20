@@ -20,6 +20,7 @@
 - Personality Reflection: While being a great mediator and also very adaptable, I struggle with social conflict. I might also lean towards the logical solution rather than the emotional one. I can make good decisions that help the team rather than only one person. 
 
 ## Will Cisco:
+- (Coder/Happiness Officer) - Works on most dev issues and is in charge of making sure the code works correctly and kept clean. Makes sure the vibes are always good and everyone enjoys the project!
 - My major is in Information Technology with on concentration in Cybersecurity. I hope to one day work with root cause analysis. <br>
 - I am a 7 which is "The Enthusiast". <br>
 - I think that this fits me very well because I am very outgoing and like to make things fun even if they aren't. I see this as a huge advantage to keep morale high. I do see myself struggling when things are boring which could possibly be a problem if not addressed. 
