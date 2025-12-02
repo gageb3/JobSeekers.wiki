@@ -21,14 +21,17 @@
 > - Has columns, statuses, company info
 > - Good UI
 > - Great for inspiration
+<br>
+<img width="900" height="500" alt="Screenshot 2025-12-02 051813" src="https://github.com/user-attachments/assets/b6661ebc-0020-4c1e-8cd4-7382e37129e1" /> 
 
-<img width="900" height="500" alt="Screenshot 2025-12-02 051813" src="https://github.com/user-attachments/assets/b6661ebc-0020-4c1e-8cd4-7382e37129e1" /> <br>
 ### Teal Job Tracker 👆🏼 
 > - One of the biggest job tracker apps
 > - Has follow-up reminders
 > - Resume tools integrated
 > - Clean visual pipeline
+<br>
+<img width="900" height="500" alt="Screenshot 2025-12-02 053410" src="https://github.com/user-attachments/assets/3066b389-0ef7-41e9-94dc-ec1b207082bd" /> 
 
-<img width="900" height="500" alt="Screenshot 2025-12-02 053410" src="https://github.com/user-attachments/assets/3066b389-0ef7-41e9-94dc-ec1b207082bd" /> <br>
 ### Notion Job Tracking Templates 👆🏼 
 > - Highly customizable database-style trackers often used by students and professionals.
+<br>
